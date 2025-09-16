@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>عش صحي</title>
+
+  <!-- خط طفولي من Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- ربط ملف الستايل -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title">عش صحي</h1>
+      <p class="site-tag">موقع يساعد الأطفال (10–15) على تعلم مهارة نظام الحياة الصحي بطريقة بسيطة ومرحة</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- الصفحة الرئيسية: GIF ومعلومات عامة -->
+    <section id="home" class="card">
+      <div class="home-content">
+        <!-- GIF -->
+        <div class="gif-wrapper">
+          <!-- استخدم GIF إن أردت تغيير الرابط -->
+          <img src="gifhamza.gif" alt="GIF توضيحي عن الحياة الصحية" class="responsive-gif">
+        </div>
+
+        <!-- معلومات عامة عن نظام الحياة الصحي وفوائده -->
+        <div class="general-info">
+          <h2>ما هو نظام الحياة الصحي؟</h2>
+          <p>نظام الحياة الصحي هو مجموعة عادات تساعد الطفل على النمو القوي والسليم: طعام متوازن، نوم كافي، حركة يومية، ورعاية للصحة النفسية. اتباع هذه العادات يساعد الطفل على التركيز في المدرسة، زيادة الطاقة، والحفاظ على مزاج جيد.</p>
+          <h3>فوائد النظام الصحي للأطفال</h3>
+          <ul class="benefits-list">
+            <li>تحسين الصحة العامة والمناعة.</li>
+            <li>زيادة التركيز والأداء الدراسي.</li>
+            <li>تنمية المهارات الحركية والقدرة على اللعب.</li>
+            <li>تحسين النوم والمزاج.</li>
+            <li>تعلم عادات جيدة تدوم مدى الحياة.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- شريط التبويبات -->
+    <nav class="tabs">
+      <button class="tab-btn" data-tab="tab-sport">الرياضة</button>
+      <button class="tab-btn" data-tab="tab-sleep">النوم</button>
+      <button class="tab-btn" data-tab="tab-food">الأكل</button>
+      <button class="tab-btn" data-tab="tab-mental">الصحة النفسية</button>
+      <button class="tab-btn" data-tab="tab-bad">العادات الخاطئة</button>
+      <button class="tab-btn" data-tab="tab-suggest">اقتراحات</button>
+    </nav>
+
+    <!-- محتوى التبويبات (مخفية افتراضياً، تظهر عند الضغط) -->
+    <section id="tab-sport" class="tab-content card hidden">
+      <h2>الرياضة وفوائدها للأطفال</h2>
+      <div class="items">
+        <div class="item">
+          <h3>1. تحسن اللياقة البدنية</h3>
+          <p class="centered">الرياضة تساعد على تقوية القلب والعضلات وزيادة القدرة على التحمل.</p>
+          <img src="psp1.jpg" alt="رياضة 1" class="medium-img centered-img">
+        </div>
+
+        <div class="item">
+          <h3>2. تعزيز التنسيق الحركي</h3>
+          <p class="centered">الأنشطة الحركية تحسن التوازن والتنسيق بين اليد والعين.</p>
+          <img src="psp2.jpg" alt="رياضة 2" class="medium-img centered-img">
+        </div>
+
+        <div class="item">
+          <h3>3. تعلم التعاون والعمل الجماعي</h3>
+          <p class="centered">الرياضات الجماعية تعلم الأطفال كيف يتعاونون ويعملون كفريق.</p>
+          <img src="psp3.jpg" alt="رياضة 3" class="medium-img centered-img">
+        </div>
+
+        <div class="item">
+          <h3>4. تحسين المزاج</h3>
+          <p class="centered">النشاط البدني يفرز مواد كيميائية في الدماغ تجعل الطفل يشعر بالسعادة.</p>
+          <img src="psp4.jpg" alt="رياضة 4" class="medium-img centered-img">
+        </div>
+
+        <div class="item">
+          <h3>5. عادات يومية صحية</h3>
+          <p class="centered">ممارسة الرياضة بانتظام تصبح عادة مفيدة مع مرور الوقت.</p>
+          <img src="psp5.jpg" alt="رياضة 5" class="medium-img centered-img">
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-sleep" class="tab-content card hidden">
+      <h2>النوم وفوائده للأطفال</h2>
+      <div class="items">
+        <div class="item">
+          <h3>1. نمو سليم</h3>
+          <p class="centered">أثناء النوم يفرز الجسم هرمونات النمو الضرورية.</p>
+          <img src="ps1.jpg" alt="نوم 1" class="medium-img centered-img">
+        </div>
+
+        <div class="item">
+          <h3>2. تحسين الذاكرة</h3>
+          <p class="centered">النوم الجيد يساعد الدماغ على حفظ المعلومات التي تعلمها الطفل.</p>
+          <img src="ps2.jpg" alt="نوم 2" class="medium-img centered-img">
+        </div>
+
+        <div class="item">
+          <h3>3. مزاج أفضل</h3>
+          <p class="centered">قلة النوم تجعل الطفل سريع الغضب ومتعب.</p>
+          <img src="ps3.jpg" alt="نوم 3" class="medium-img centered-img">
+        </div>
+
+        <div class="item">
+          <h3>4. زيادة التركيز</h3>
+          <p class="centered">النوم الكافي يساعد على التركيز في المدرسة والواجبات.</p>
+          <img src="ps4.jpg" alt="نوم 4" class="medium-img centered-img">
+        </div>
+
+        <div class="item">
+          <h3>5. تقوية المناعة</h3>
+          <p class="centered">النوم الجيد يساعد الجسم على مقاومة الأمراض.</p>
+          <img src="ps5.jpg" alt="نوم 5" class="medium-img centered-img">
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-food" class="tab-content card hidden">
+      <h2>الأكل وأهميته للأطفال</h2>
+      <div class="items">
+        <div class="item">
+          <h3>1. طعام متوازن للطاقة</h3>
+          <p class="centered">الأكل الصحيح يمنح الطفل الطاقة للمدرسة واللعب.</p>
+          <img src="peat1.jpg" alt="أكل 1" class="medium-img centered-img">
+        </div>
+
+        <div class="item">
+          <h3>2. نمو سليم</h3>
+          <p class="centered">الفيتامينات والمعادن مهمة لنمو العظام والعضلات.</p>
+          <img src="peat2.jpg" alt="أكل 2" class="medium-img centered-img">
+        </div>
+
+        <div class="item">
+          <h3>3. صحة الأسنان</h3>
+          <p class="centered">الحد من الحلويات يحافظ على الأسنان.</p>
+          <img src="peat3.jpg" alt="أكل 3" class="medium-img centered-img">
+        </div>
+
+        <div class="item">
+          <h3>4. تركيز أفضل</h3>
+          <p class="centered">وجبات منتظمة تساعد على تركيز الطفل بالمدرسة.</p>
+          <img src="peat4.jpg" alt="أكل 4" class="medium-img centered-img">
+        </div>
+
+        <div class="item">
+          <h3>5. عادات أكل جيدة</h3>
+          <p class="centered">تعلم اختيار الأطعمة الصحية من الصغر يعزز صحة المستقبل.</p>
+          <img src="peat5.jpg" alt="أكل 5" class="medium-img centered-img">
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-mental" class="tab-content card hidden">
+      <h2>أهمية الصحة النفسية</h2>
+      <div class="items">
+        <div class="item">
+          <h3>1. فهم المشاعر</h3>
+          <p class="centered">تعلم التعبير عن المشاعر يساعد الطفل على التعامل مع الضيق.</p>
+          <img src="phealth1.jpg" alt="نفسي 1" class="medium-img centered-img">
+        </div>
+
+        <div class="item">
+          <h3>2. تقليل التوتر</h3>
+          <p class="centered">تمارين التنفس والنشاط تساعد على الشعور بالهدوء.</p>
+          <img src="phealth2.jpg" alt="نفسي 2" class="medium-img centered-img">
+        </div>
+
+        <div class="item">
+          <h3>3. بناء ثقة بالنفس</h3>
+          <p class="centered">المدح والتشجيع يعززان ثقة الطفل بنفسه.</p>
+          <img src="phealth3.jpg" alt="نفسي 3" class="medium-img centered-img">
+        </div>
+
+        <div class="item">
+          <h3>4. التواصل مع الآخرين</h3>
+          <p class="centered">التحدث مع الأهل أو الأصدقاء يساعد على حل المشكلات.</p>
+          <img src="phealth4.jpg" alt="نفسي 4" class="medium-img centered-img">
+        </div>
+
+        <div class="item">
+          <h3>5. طلب المساعدة عند الحاجة</h3>
+          <p class="centered">من الطبيعي طلب المساعدة من شخص موثوق عندما يشعر الطفل بالحزن الشديد.</p>
+          <img src="phealth5.jpg" alt="نفسي 5" class="medium-img centered-img">
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-bad" class="tab-content card hidden">
+      <h2>العادات الخاطئة التي يجب تجنبها</h2>
+      <div class="items">
+        <div class="item">
+          <h3>1. الإفراط في السكريات</h3>
+          <p class="centered">تناول الكثير من الحلويات يضر الأسنان والطاقة.</p>
+          <img src="prot1.jpg" alt="خاطئ 1" class="medium-img centered-img">
+        </div>
+
+        <div class="item">
+          <h3>2. الجلوس الطويل بدون حركة</h3>
+          <p class="centered">الجلوس لفترات طويلة يضعف الجسم ويقلل النشاط.</p>
+          <img src="prot2.jpg" alt="خاطئ 2" class="medium-img centered-img">
+        </div>
+
+        <div class="item">
+          <h3>3. استخدام الشاشات قبل النوم مباشرة</h3>
+          <p class="centered">الشاشات تؤثر على نوم الطفل وجودته.</p>
+          <img src="prot3.jpg" alt="خاطئ 3" class="medium-img centered-img">
+        </div>
+
+        <div class="item">
+          <h3>4. تجاهل تنظيف الأسنان</h3>
+          <p class="centered">التنظيف اليومي يمنع التسوس ويحافظ على الصحة.</p>
+          <img src="prot4.jpg" alt="خاطئ 4" class="medium-img centered-img">
+        </div>
+
+        <div class="item">
+          <h3>5. تجاهل المشاعر</h3>
+          <p class="centered">كبت المشاعر قد يسبب توترًا ومشاكل لاحقًا.</p>
+          <img src="prot5.jpg" alt="خاطئ 5" class="medium-img centered-img">
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-suggest" class="tab-content card hidden">
+      <h2>صندوق الاقتراحات</h2>
+      <p class="centered">اكتب اقتراحك لتحسين الموقع أو فكرة جديدة تحب تشوفها هنا:</p>
+      <form id="suggest-form" class="suggest-form" onsubmit="handleSuggest(event)">
+        <textarea id="suggestion" name="suggestion" placeholder="اكتب اقتراحك هنا..." required></textarea>
+        <button type="submit" class="send-btn">إرسال</button>
+      </form>
+      <p id="suggest-feedback" class="feedback hidden centered"></p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© جميع الحقوق محفوظة — عش صحي</p>
+    </div>
+  </footer>
+
+  <!-- سكريبت صغير للتنقل بين التبويبات وإظهارها -->
+  <script>
+    const tabButtons = document.querySelectorAll('.tab-btn');
+    const tabs = document.querySelectorAll('.tab-content');
+
+    function hideAllTabs() {
+      tabs.forEach(t => {
+        t.classList.add('hidden');
+      });
+      tabButtons.forEach(b => b.classList.remove('active'));
+    }
+
+    tabButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const id = btn.getAttribute('data-tab');
+        const tab = document.getElementById(id);
+        hideAllTabs();
+        if (tab) {
+          tab.classList.remove('hidden');
+          btn.classList.add('active');
+          // تمرير سلس للمحتوى المفتوح
+          tab.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+      });
+    });
+
+    // نموذج الاقتراحات (لا يرسل فعليًا؛ يعرض رسالة نجاح)
+    function handleSuggest(e) {
+      e.preventDefault();
+      const textarea = document.getElementById('suggestion');
+      const feedback = document.getElementById('suggest-feedback');
+      const val = textarea.value.trim();
+      if (!val) return;
+      // هنا نعرض رسالة نجاح بسيطة
+      feedback.textContent = 'شكرًا على اقتراحك! تم استلامه بنجاح.';
+      feedback.classList.remove('hidden');
+      // مسح الحقل بعد الإرسال
+      textarea.value = '';
+      setTimeout(() => { feedback.classList.add('hidden'); }, 5000);
+    }
+
+    // افتراضياً: اخفاء كل التبويبات عند تحميل الصفحة (مطلوب)
+    hideAllTabs();
+  </script>
+</body>
+</html>

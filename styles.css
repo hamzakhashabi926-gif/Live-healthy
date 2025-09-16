@@ -1,0 +1,187 @@
+/* styles.css */
+/* إعدادات عامة */
+:root{
+  --light-blue: #cfeeff; /* أزرق فاتح */
+  --white: #ffffff;
+  --accent: #6fc7ff;
+  --text: #08304b;
+  --kid-font: "Baloo 2", sans-serif;
+}
+
+*{box-sizing:border-box}
+html,body{
+  margin:0;
+  padding:0;
+  font-family: var(--kid-font);
+  background: linear-gradient(180deg, var(--light-blue) 0%, #f7fdff 100%);
+  color: var(--text);
+  min-height:100%;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* حاوية */
+.container{
+  width:95%;
+  max-width:1000px;
+  margin:18px auto;
+  padding:0 12px;
+}
+
+/* ترويسة الموقع */
+.site-header{
+  background: var(--white);
+  border-radius:14px;
+  padding:18px;
+  box-shadow: 0 4px 10px rgba(6,30,51,0.06);
+  text-align:center;
+}
+.site-title{
+  margin:0;
+  font-size:34px;
+  color:var(--accent);
+  letter-spacing:1px;
+}
+.site-tag{
+  margin-top:6px;
+  margin-bottom:0;
+  color:#0b3b57;
+}
+
+/* البطاقات والمحتوى */
+.card{
+  background: rgba(255,255,255,0.95);
+  border-radius:12px;
+  padding:18px;
+  margin-top:18px;
+  box-shadow: 0 6px 18px rgba(6,30,51,0.06);
+}
+
+/* GIF */
+.gif-wrapper{
+  text-align:center;
+  margin-bottom:12px;
+}
+.responsive-gif{
+  width:100%;
+  max-width:640px;
+  height:auto;
+  border-radius:8px;
+  display:inline-block;
+}
+
+/* قائمة الفوائد */
+.benefits-list{
+  margin:8px 0 0 0;
+  padding-left:18px;
+}
+
+/* شريط التبويبات */
+.tabs{
+  display:flex;
+  gap:10px;
+  justify-content:center;
+  flex-wrap:wrap;
+  margin-top:14px;
+}
+
+/* أزرار التبويب - بخط محبب للاطفال */
+.tab-btn{
+  background: linear-gradient(180deg, var(--white), #e9f9ff);
+  border: 2px solid transparent;
+  padding:10px 14px;
+  border-radius:14px;
+  cursor:pointer;
+  font-size:17px;
+  box-shadow: 0 4px 8px rgba(15,76,110,0.06);
+  transition:all .18s ease;
+  color: #04526a;
+  font-weight:700;
+}
+.tab-btn:hover{ transform:translateY(-3px); box-shadow: 0 8px 18px rgba(15,76,110,0.1); }
+.tab-btn.active{
+  background: linear-gradient(180deg, var(--accent), #7fd7ff);
+  color: white;
+  border-color: rgba(255,255,255,0.6);
+}
+
+/* محتوى التبويبات */
+.tab-content h2{
+  margin-top:0;
+  text-align:center;
+  color:#034b60;
+}
+.items{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  margin-top:12px;
+}
+
+/* كل عنصر */
+.item h3{
+  margin:0 0 6px 0;
+  font-size:18px;
+  text-align:center;
+}
+.item p{ margin:0 0 8px 0; }
+
+/* محاذاة النص في الوسط */
+.centered{ text-align:center; }
+.centered-img{ display:block; margin:8px auto 0 auto; }
+
+/* صور متوسطة */
+.medium-img{
+  width:300px;
+  height:200px;
+  object-fit:cover;
+  border-radius:8px;
+  box-shadow: 0 6px 14px rgba(6,30,51,0.06);
+}
+
+/* صندوق الاقتراحات */
+.suggest-form{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  align-items:center;
+}
+.suggest-form textarea{
+  width:100%;
+  max-width:720px;
+  min-height:120px;
+  border-radius:10px;
+  padding:12px;
+  font-size:16px;
+  border:2px solid #d7f1ff;
+  resize:vertical;
+  font-family:var(--kid-font);
+}
+.send-btn{
+  padding:10px 22px;
+  border-radius:12px;
+  border:none;
+  background: linear-gradient(90deg, #5fc2ff, #2ba6e6);
+  color:white;
+  font-weight:700;
+  cursor:pointer;
+  box-shadow: 0 6px 12px rgba(43,166,230,0.25);
+}
+.feedback{ margin-top:8px; color:#04627f; }
+
+/* اخفاء التبويبات افتراضياً */
+.hidden{ display:none; }
+
+/* فوتر */
+.site-footer{
+  text-align:center;
+  margin:26px auto 40px auto;
+  color:#0b4157;
+  opacity:0.85;
+}
+
+/* استجابة للشاشات الصغيرة */
+@media (max-width:640px){
+  .medium-img{ width:100%; height:auto; max-width:360px; }
+  .tab-btn{ font-size:15px; padding:8px 10px; }
+}
